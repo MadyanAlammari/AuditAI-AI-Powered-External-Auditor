@@ -1,8 +1,10 @@
 # 🧾 AuditAI — AI-Powered External Auditor
 
+![Original interface with fictional demo records](docs/demo-preview.png)
+
 > Intelligent financial auditing system automating reconciliation, anomaly detection, and OCR invoice validation for enterprise-level audit operations.
 
-[![Status](https://img.shields.io/badge/Status-Complete-00d1b2?style=flat-square)](https://github.com/MadyanAlammari)
+[![Status](https://img.shields.io/badge/Status-Academic%20Prototype-00d1b2?style=flat-square)](https://github.com/MadyanAlammari)
 [![Python](https://img.shields.io/badge/Python-3.10-blue?style=flat-square&logo=python)](https://python.org)
 [![KAU](https://img.shields.io/badge/KAU-Capstone%20Project-amber?style=flat-square)](https://kau.edu.sa)
 [![Score](https://img.shields.io/badge/Audit%20Score-80%2F100-green?style=flat-square)]()
@@ -10,11 +12,27 @@
 
 ---
 
+## Try the original interface
+**[Open the browser demo](https://madyanalammari.github.io/demos/auditai/)**
+
+Demo email: `demo@auditai.example`<br>
+Demo password: `AuditAI-Demo-2026`
+
+This preserves the original HTML interface and uses a local mock for navigation, sample identity and fictional company records. Authentication is simulated; no real password, identity document, invoice or financial data is required. Google sign-in, real password reset and backend processing are not provided by this demo. The browser demo is not the production OCR engine.
+
+[Explore the smaller sample rule-checking workspace](https://madyanalammari.github.io/demos/auditai/workflow.html).
+
+## My contribution
+Within the three-person capstone team, I implemented the Python backend, OCR/pdfplumber invoice extraction, audit-processing logic and tests. I worked with accounting practitioners to understand reconciliation requirements. Frontend/database work is not claimed as my sole contribution.
+
+## Reading the reported results
+The original academic report records **423 matches among 438 processed invoices (96.6%)**: 24 full matches plus 399 derived matches, with 15 partial matches. This is a rule-based reconciliation match rate on that evaluation set, not a general OCR accuracy benchmark. A zero VAT-error count describes what was observed in the tested records; it does not establish perfect detection on every future invoice. Processing time and completion figures remain historical report figures and have not been rerun in the public browser demo.
+
 ## 📌 Overview
 
 **AuditAI** is an intelligent AI-powered external auditing system developed as a Senior Capstone Project (CPCS499) at King Abdulaziz University. The system automates financial reconciliation and anomaly detection — replacing time-consuming manual audit procedures with an efficient, scalable, and accurate automated pipeline.
 
-The system accepts **10 standard financial files** and performs comprehensive validation across **4 audit modules**, tested on real enterprise data.
+The system accepts **10 standard financial files** and performs comprehensive validation across **5 audit modules**, tested on real enterprise data.
 
 ---
 
@@ -29,7 +47,7 @@ The system accepts **10 standard financial files** and performs comprehensive va
 | Missing Invoice Sequences | **0** gaps found |
 | AR Reconciliation | **83.8%** (31/37 customers) |
 | Processing Time | **18–32 minutes** (~4.9 sec/invoice) |
-| System Completion | **98%** of planned requirements |
+| Reported requirement completion | **98%** in the original academic report (not a production-readiness score) |
 
 ---
 
